@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-110 -166 420 420">
+  <!-- The M's rings only: the complement of m-icon.svg (the tile with the rings cut out), same
+       viewBox, so the two line up. Used as a mask by metrics-brand-icon (app/globals.css). -->
+  <defs>
+    <mask id="m" x="-70" y="-70" width="340" height="227" maskUnits="userSpaceOnUse">
+      <g fill="white">
+        <circle cx="0" cy="87" r="70"/>
+        <circle cx="50" cy="0" r="70"/>
+        <circle cx="150" cy="0" r="70"/>
+        <circle cx="200" cy="87" r="70"/>
+      </g>
+      <g fill="black">
+        <circle cx="0" cy="87" r="60"/>
+        <circle cx="50" cy="0" r="60"/>
+        <circle cx="150" cy="0" r="60"/>
+        <circle cx="200" cy="87" r="60"/>
+      </g>
+      <g fill="white">
+        <circle cx="0" cy="87" r="48"/>
+        <circle cx="50" cy="0" r="48"/>
+        <circle cx="150" cy="0" r="48"/>
+        <circle cx="200" cy="87" r="48"/>
+      </g>
+      <g fill="black">
+        <circle cx="0" cy="87" r="38"/>
+        <circle cx="50" cy="0" r="38"/>
+        <circle cx="150" cy="0" r="38"/>
+        <circle cx="200" cy="87" r="38"/>
+      </g>
+      <g fill="white">
+        <circle cx="0" cy="87" r="26"/>
+        <circle cx="50" cy="0" r="26"/>
+        <circle cx="150" cy="0" r="26"/>
+        <circle cx="200" cy="87" r="26"/>
+      </g>
+      <g fill="black">
+        <circle cx="0" cy="87" r="16"/>
+        <circle cx="50" cy="0" r="16"/>
+        <circle cx="150" cy="0" r="16"/>
+        <circle cx="200" cy="87" r="16"/>
+      </g>
+    </mask>
+  </defs>
+  <rect x="-70" y="-70" width="340" height="227" fill="#000" mask="url(#m)"/>
+</svg>
