@@ -3,4 +3,4 @@
 :HL["/_next/static/media/Montserrat_Italic_Variable-s.p.3ph47vh4_uosg.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/Montserrat_Variable-s.p.3i29y7cllsce5.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"8akH02K1sq1z3nP0N4DSW","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"PDSqQJZenvQuYQJijQKGc","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
